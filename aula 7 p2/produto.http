@@ -1,0 +1,14 @@
+GET http://localhost:3000/produtos?categoria=bebidas
+
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Cerveja Heineken",
+  "preco": 8.50,
+  "categoria": "bebidas",
+  "estoque": 60
+}
+
+DELETE http://localhost:3000/produtos/5
+
